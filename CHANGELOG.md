@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.5](https://github.com/seuros/window_machines/compare/window_machines/v0.4.4...window_machines/v0.4.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([78c3d83](https://github.com/seuros/window_machines/commit/78c3d83750632b5e26a2f608abeebacd7bc55c27))
+
 ## [0.4.4](https://github.com/seuros/window_machines/compare/window_machines/v0.4.3...window_machines/v0.4.4) (2026-11-16)
 
 
